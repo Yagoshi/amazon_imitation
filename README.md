@@ -1,0 +1,2 @@
+# amazon_imitation
+claudeに某ECサイトを模倣させてみた
